@@ -50,8 +50,8 @@ function GenreList() {
         alignItems="center"
         justifyContent="center"
       >
-        <Link fontSize="sm" display="flex" href="https://getimad.me">
-          Designed & Built by getimad.me
+        <Link fontSize="sm" display="flex" href="https://iez.me">
+          Designed & Built by iez.me
         </Link>
       </Box>
     </Box>
