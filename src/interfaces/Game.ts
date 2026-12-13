@@ -6,7 +6,7 @@ interface Game {
   slug: string;
   name: string;
   description_raw: string;
-  background_image: string;
+  background_image: string | null;
   genres: Genre[];
   parent_platforms: { platform: Platform }[];
   metacritic: number;

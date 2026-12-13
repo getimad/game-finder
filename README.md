@@ -1,32 +1,32 @@
 # Game Finder
 
-This is a web app built with:
+A React game-discovery portfolio application powered by the RAWG API, React Query, Zustand, and Chakra UI.
 
-- React
-- React Query
-- Zustand
-- Chakra UI
+Visitors can browse games, filter by genre and platform, sort results, search for titles, and explore screenshots, release dates, genres, platforms, and descriptions. The application is connected to the [iez.me portfolio](https://iez.me).
 
-### Prerequisites
+## Live site
 
-- Node.js
-- npm
+[game-finder.iez.me](https://game-finder.iez.me)
 
-## Getting Started
+## Features
 
-To get started with Game Finder, follow these steps:
+- Searchable and filterable game catalog
+- Infinite scrolling
+- Detailed game pages with crawlable links
+- Responsive dark and light themes
+- Route-aware metadata, Open Graph tags, and JSON-LD
+- Sitemap, robots policy, and web app manifest
 
-1. Clone this repository to your local machine. ⬇️
-2. Open the project directory: `cd ./game-finder` 👣
-3. Run `npm install` to install the required dependencies. 🤖
-4. Get a RAWG API key at https://rawg.io/apidocs. You'll have to create an account first. ✅
-5. Add the API key to **src/services/api-client.ts**. 🆗
-   ```typescript
-   const axiosInstance = axios.create({
-     baseURL: 'https://api.rawg.io/api',
-     params: {
-       key: // Pass here your API Key as a string.
-     }
-   });
-   ```
-6. Run `npm run dev` to start the web server. 💫
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```

@@ -8,11 +8,15 @@ import GameDetail from '../components/GameDetail';
 function GameDetailPage() {
   const { slug } = useParams();
   const location = useLocation();
+  const imageUri = (
+    location.state as { imageUri?: string | null } | null
+  )?.imageUri;
 
   return (
     <>
-      <GameBackground uri={location.state.imageUri} />  {/* Get background image from HomePage */}
+      {imageUri && <GameBackground uri={imageUri} />}
       <Grid
+        as='main'
         templateAreas={{
           base: `'main'`,
           md: `'main right'`,

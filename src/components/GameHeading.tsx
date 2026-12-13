@@ -12,10 +12,11 @@ function GameHeading() {
   const { data: platformData } = usePlatforms();
   const platform = platformData?.results.find(platform => platform.id === gameQuery.platformId);
 
-  const content = `${platform?.name || ''} ${genre?.name || ''} Games`;
+  const filters = [platform?.name, genre?.name].filter(Boolean).join(' ');
+  const content = filters ? `${filters} Games` : 'Discover games';
 
   return (
-    <Heading fontSize={['5xl', '6xl']}>
+    <Heading as='h1' fontSize={['5xl', '6xl']}>
       {content}
     </Heading>
   );

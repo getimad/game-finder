@@ -1,0 +1,16 @@
+{
+  "name": "Game Finder - Discover Your Next Video Game",
+  "short_name": "Game Finder",
+  "description": "Discover video games by genre, platform, rating, screenshots, and release date.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#171923",
+  "theme_color": "#171923",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
